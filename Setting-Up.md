@@ -9,5 +9,5 @@
 * Congratulations, you're wonderful!
 
 # Notes
-* If you don't want to set up small image, leave both related fields in the program blank, don't input **None**.
+* If you don't want to set up small or large image, leave all related fields in the program blank.
 * If large image is not set, small image settings will be ignored.
