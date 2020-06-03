@@ -1,5 +1,5 @@
 # Setup process
-* Go to https://discordapp.com/developers/applications/
+* Go to https://discord.com/developers/applications/
 * Click **Create an application**
 * Rename the application, chosen name will be displayed after "Playing" in the status. Leave everything else as is.
 * Copy **Client ID** (NOT CLIENT SECRET!) and paste it in Custom RP field **ID**, then press **Connect**. If done correctly, your status in Discord should now say "Playing **[name of the app]**"
