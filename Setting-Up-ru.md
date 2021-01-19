@@ -1,5 +1,5 @@
+[English](https://github.com/maximmax42/Discord-CustomRP/wiki/Setting-Up) | **Русский**
 # Настройка
-[In English](https://github.com/maximmax42/Discord-CustomRP/wiki/Setting-Up) | **На русском**
 ## Процесс настройки
 * Перейдите на сайт https://discord.com/developers/applications/.
 * Нажмите **New Application** в правой верхней части страницы.
