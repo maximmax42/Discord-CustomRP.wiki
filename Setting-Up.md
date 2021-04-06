@@ -8,7 +8,10 @@
   * Note: If you have a custom status set (the one with emoji), it will be prioritized over your CustomRP one. It will be seen in the profile popup though.
 * On your application's page, navigate to Rich Presence -> Art Assets and upload at least one image under Rich Presence Assets if you want to use them. In CustomRP, there is a handy **Upload Assets** button in File menu (you can also use Ctrl+U) that will take you there if your ID field is set up properly.
 * Navigate to Visualizer page to set up fields **State, Details, Large Image Key, Large Image Text, Small Image Key, Small Image Text, Party Size, Party Max**. All of those are optional.
-* After you've found the setup that pleases you, copy the values into Custom RP's corresponding fields and hit **Update Presence** (or **Connect** if you aren't already connected).
+* After you've found the setup that pleases you, copy the values into Custom RP's corresponding fields.
+* If you want to set up buttons as well, fill in both Text and URL fields.
+  * Note: When you will click on the buttons in your own presence, they will not work, but don't worry, they will work for everyone else. It's a problem on Discord's side.
+* Hit **Update Presence** (or **Connect** if you aren't already connected).
 * Congratulations, you're wonderful!
 
 ## Notes
