@@ -9,10 +9,16 @@
 * On your application's page, navigate to Rich Presence -> Art Assets and upload at least one image under Rich Presence Assets if you want to use them. In CustomRP, there is a handy **Upload Assets** button in File menu (you can also use Ctrl+U) that will take you there if your ID field is set up properly.
 * Navigate to Visualizer page to set up fields **State, Details, Large Image Key, Large Image Text, Small Image Key, Small Image Text, Party Size, Party Max**. All of those are optional.
 * After you've found the setup that pleases you, copy the values into Custom RP's corresponding fields.
+  * Tip: You can hover over almost any control in the app and it'll give you a tooltip!
 * If you want to set up buttons as well, fill in both Text and URL fields.
   * Note: When you will click on the buttons in your own presence, they will not work, but don't worry, they will work for everyone else. It's a problem on Discord's side.
 * Hit **Update Presence** (or **Connect** if you aren't already connected).
 * Congratulations, you're wonderful!
+
+### I use more than one Discord client, what do I do?
+If you have more than one Discord client and you wish your presence to show up on a different account from the one app chose automatically, please press **Disconnect**, then hold Ctrl key on your keyboard and press **Connect**. A window with a number input will pop up, put a number 1, close the window, and press **Connect** again, without Ctrl. In case it's a wrong account again, try number 0, then 2 and so on up until 9.
+
+If you want the presence to be active for all accounts you're logged into, sorry, it's not possible just yet. Stay tuned for updates though!
 
 ## Notes
 * If you don't want to set up small or large image, leave all related fields in the program blank.
