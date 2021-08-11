@@ -21,5 +21,6 @@ If you have more than one Discord client and you wish your presence to show up o
 If you want the presence to be active for all accounts you're logged into, sorry, it's not possible just yet. Stay tuned for updates though!
 
 ## Notes
+* If you experience any errors, check [this page](https://github.com/maximmax42/Discord-CustomRP/wiki/FAQ).
 * If you don't want to set up small or large image, leave all related fields in the program blank.
 * If large image is not set, small image settings will be ignored.
