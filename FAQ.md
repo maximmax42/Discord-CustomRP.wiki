@@ -15,6 +15,6 @@ You might have gotten a timeout from Discord because of connecting/changing pres
 ### The app says "Wrong ID?"/"Is Discord running?" even though I'm sure I did everything right and Discord is running.
 Try adding CustomRP (and maybe Discord) to firewall/antivirus exceptions. If that doesn't help, I never could figure out what causes this, sorry.
 ### The app was working before, but then it crashed and now it doesn't launch at all.
-Perhaps you have inserted a long string of fancy text (or text in another language) in a field and that crashed the app. To fix this, press Win+R, type `%localappdata%\maximmax42` and delete or rename folders with CustomRP in the name, then start the app. Note that this resets the app completely.
+Perhaps you have inserted a long string of fancy text (or text in a language that uses non-Latin letters) in a field and that crashed the app. To fix this, press Win+R, type `%localappdata%\maximmax42` and delete or rename folders with CustomRP in the name, then start the app. Note that this resets the app completely.
 
 If you can't find an answer to your question/problem, message me on Discord (maximmax42#5572) or [open an issue](https://github.com/maximmax42/Discord-CustomRP/issues/new/choose).
