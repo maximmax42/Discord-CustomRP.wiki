@@ -9,6 +9,8 @@ No, it's also a Discord limitation.
 The app is built using a Windows-only library, therefore supporting Linux and Mac would mean rewriting whole app in a different library/coding language which I'm not planning just yet.
 ### Will there be a different theme?
 That would also require to significantly rewrite the app. Maybe for the version 2.0 I'll do something, but I can't say when or if it will release.
+### A window called "Pipe" opened up for some reason, what is this?
+It opened up because you pressed Ctrl+Shift and clicked Connect button (or Ctrl and Connect button or Reconnect in tray icon menu on older versions). Leave it at -1 and close it. It's used for situations when you have more than one Discord client running at the same time. Changing pipe number effectively chooses which client you want your presence to be in.
 ## Troubleshooting
 ### The app is connecting indefinitely, even though it worked before.
 You might have gotten a timeout from Discord because of connecting/changing presence a lot. Disconnect, wait 5-10 minutes, try to connect again. Restarting Discord might help too.
