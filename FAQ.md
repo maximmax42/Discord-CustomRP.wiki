@@ -12,6 +12,8 @@ That would also require to significantly rewrite the app. Maybe for the version 
 ### A window called "Pipe" opened up for some reason, what is this?
 It opened up because you pressed Ctrl+Shift and clicked Connect button (or Ctrl and Connect button or Reconnect in tray icon menu on older versions). Leave it at -1 and close it. It's used for situations when you have more than one Discord client running at the same time. Changing pipe number effectively chooses which client you want your presence to be in.
 ## Troubleshooting
+### The app has connected, but I don't see the status in my profile.
+Make sure you have enabled activity status in Discord settings: `Activity Status` -> check `Display current activity as a status message.`
 ### The app is connecting indefinitely, even though it worked before.
 You might have gotten a timeout from Discord because of connecting/changing presence a lot. Disconnect, wait 5-10 minutes, try to connect again. Restarting Discord might help too.
 ### The app says "Wrong ID?"/"Is Discord running?" even though I'm sure I did everything right and Discord is running.
