@@ -1,6 +1,6 @@
 **English** | [Русский](https://github.com/maximmax42/Discord-CustomRP/wiki/Setting-Up-ru)
 # Setting Up
-If you experience any errors, check [this page](https://github.com/maximmax42/Discord-CustomRP/wiki/FAQ).
+If you experience any errors, check out [FAQ](https://github.com/maximmax42/Discord-CustomRP/wiki/FAQ).
 ## Setup process
 * Go to https://discord.com/developers/applications/.
 * Click **New Application** in the upper right corner.
