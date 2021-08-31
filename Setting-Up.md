@@ -17,7 +17,7 @@ If you experience any errors, check out [FAQ](https://github.com/maximmax42/Disc
 * Congratulations, you're wonderful!
 
 ### I use more than one Discord client, what do I do?
-If you have more than one Discord client and you wish your presence to show up on a different account from the one app chose automatically, please press **Disconnect**, then hold Ctrl key on your keyboard and press **Connect**. A window with a number input will pop up, put a number 1, close the window, and press **Connect** again, without Ctrl. In case it's a wrong account again, try number 0, then 2 and so on up until 9.
+If you have more than one Discord client and you wish your presence to show up on a different account from the one app chose automatically, please press **Disconnect**, then hold Ctrl+Shift keys on your keyboard and press **Connect**. A window with a number input will pop up, put a number 1, close the window, and press **Connect** again, without Ctrl+Shift. In case it's a wrong account again, try number 0, then 2 and so on up until 9.
 
 If you want the presence to be active for all accounts you're logged into, sorry, it's not possible just yet. Stay tuned for updates though!
 
