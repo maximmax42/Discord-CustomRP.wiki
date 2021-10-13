@@ -3,7 +3,7 @@
 ## Questions
 ### Can I add more than 2 buttons?
 No, it's a limitation of Discord.
-### Can I use a different type of activity (e.g. listening, watching)?
+### Can I use a different type of activity (e.g. listening, watching, streaming)?
 No, it's also a Discord limitation.
 ### Why if I set a timestamp couple days in the future, Discord only shows how many hours left?
 You guessed it, it's also a Discord limitation.
