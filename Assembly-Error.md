@@ -1,0 +1,1 @@
+If you're seeing this page and you didn't open it yourself, CustomRP has crashed because it couldn't load one of its dependencies. This is caused by either a corrupted installation, or by your antivirus quarantining necessary files. Please add `%appdata%\CustomRP` to the antivirus exceptions and reinstall CustomRP (or un-quarantine the files from that folder, if there are any).
