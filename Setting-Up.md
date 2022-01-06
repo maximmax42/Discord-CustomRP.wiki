@@ -8,6 +8,7 @@ If you experience any errors, check out [FAQ](https://github.com/maximmax42/Disc
 * Copy **Client ID** (NOT CLIENT SECRET!) and paste it in Custom RP field **ID**, then press **Connect**. If done correctly, your status in Discord should now say "Playing **[name of the app]**".
   * Note: If you have a custom status set (the one with emoji), it will be prioritized over your CustomRP one. It will be seen in the profile popup though.
 * On your application's page, navigate to Rich Presence -> Art Assets and upload at least one image under Rich Presence Assets if you want to use them. In CustomRP, there is a handy **Upload Assets** button in File menu (you can also use Ctrl+U) that will take you there if your ID field is set up properly.
+  * Note: For now, please don't name the assets with names longer than 32 symbols.
 * Navigate to Visualizer page to set up fields **State, Details, Large Image Key, Large Image Text, Small Image Key, Small Image Text, Party Size, Party Max**. All of those are optional.
 * After you've found the setup that pleases you, copy the values into Custom RP's corresponding fields.
   * Tip: You can hover over almost any control in the app (including labels line **Details**) and it'll give you a tooltip!
