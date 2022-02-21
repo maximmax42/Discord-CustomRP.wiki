@@ -13,6 +13,8 @@ The app is built using a Windows-only library, therefore supporting Linux and Ma
 It opened up because you pressed Ctrl+Shift and clicked Connect button (or Ctrl and Connect button or Reconnect in tray icon menu on older versions). Leave it at -1 and close it. It's used for situations when you have more than one Discord client running at the same time. Changing pipe number effectively chooses which client you want your presence to be in.
 ## Troubleshooting
 Before trying anything, make sure you are on the latest version of CustomRP!
+### When I click on custom buttons in my profile, they don't work.
+It's a problem on Discord's side, they will work for everyone else.
 ### I installed CustomRP but it doesn't start.
 This is most likely your antivirus preventing the app from launching. Add `%appdata%\CustomRP` folder to exceptions.
 ### The app has connected, but I don't see the status in my profile.
