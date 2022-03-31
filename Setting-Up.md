@@ -4,11 +4,13 @@ If you experience any errors, check out [FAQ](https://github.com/maximmax42/Disc
 ## Setup process
 * Go to https://discord.com/developers/applications/.
 * Click **New Application** in the upper right corner.
+
 ![image](https://user-images.githubusercontent.com/2225711/161050202-c796103d-6712-401e-be96-3f3712512375.png)
 * Choose the name for the application, it will be displayed after "Playing" in the status; hit **Create**.
 * Copy the **Application ID** and paste it in Custom RP field **ID**, then press **Connect**. If done correctly, your status in Discord should now say "Playing **[name of the app]**".
-![image](https://user-images.githubusercontent.com/2225711/161050341-8169af53-5d3f-44d6-b745-cc711e8d1476.png)
   * Note: If you have a custom status set (the one with emoji), it will be prioritized over your CustomRP one. It will be seen in the profile popup though.
+
+![image](https://user-images.githubusercontent.com/2225711/161050341-8169af53-5d3f-44d6-b745-cc711e8d1476.png)
 * On your application's page, navigate to Rich Presence -> Art Assets and upload at least one image under Rich Presence Assets if you want to use them. In CustomRP, there is a handy **Upload Assets** button in File menu (you can also use Ctrl+U) that will take you there if your ID field is set up properly.
   * Alternatively, you can just insert a URL to the image in the **Key** field.
   * Note: While you can name your asset with any name up to 999 symbols, the API will only accept names with 256 symbols max.
