@@ -17,6 +17,8 @@ Before trying anything, make sure you are on the latest version of CustomRP!
 It's a problem on Discord's side, they will work for everyone else.
 ### I installed CustomRP but it doesn't start.
 This is most likely your antivirus preventing the app from launching. Add `%appdata%\CustomRP` folder to exceptions.
+### I installed CustomRP, allowed analytics and the app doesn't work anymore.
+Kill the app in the Task Manager, delete `%localappdata%\maximmax42` folder, start the app again and don't allow analytics.
 ### The app has connected, but I don't see the status in my profile.
 Make sure you have enabled activity status in Discord settings: `Activity Status` -> check `Display current activity as a status message.`
 ### The app was working, but now it's connecting indefinitely.
