@@ -15,7 +15,7 @@ If you experience any errors, check out [FAQ](https://github.com/maximmax42/Disc
   * Alternatively, you can just insert a URL to the image in the **Key** field.
   * Note: While you can name your asset with any name up to 999 symbols, the API will only accept names with 256 symbols max.
 * Navigate to Visualizer page to set up fields **State, Details, Large Image Key, Large Image Text, Small Image Key, Small Image Text, Party Size, Party Max**. All of those are optional.
-* After you've found the setup that pleases you, copy the values into Custom RP's corresponding fields.
+* After you've found the setup that pleases you, copy the values into CustomRP's corresponding fields.
   * Tip: You can hover over almost any control in the app (including labels line **Details**) and it'll give you a tooltip!
 * If you want to set up buttons as well, fill in both Text and URL fields.
   * Note: When you will click on the buttons in your own presence, they will not work, but don't worry, they will work for everyone else. It's a problem on Discord's side.
