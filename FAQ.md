@@ -24,7 +24,7 @@ Make sure you have enabled activity status in Discord settings: `Activity Status
 ### The app was working, but now it's connecting indefinitely.
 You might have gotten a timeout from Discord because of connecting/changing presence a lot. Disconnect, wait 5-10 minutes, try to connect again. Restarting Discord might help too.
 ### The app says "Wrong ID?"/"Is Discord running?" or connects indefinitely even though I'm sure I did everything right and Discord is running.
-Sometimes this is caused by BetterDiscord. If you have it installed, try to reinstall it. If you don't, try running CustomRP as an administrator. If that doesn't help, try adding CustomRP (and maybe Discord) to firewall/antivirus exceptions, and then restart both applications or your whole PC. If that doesn't help, I never could figure out what causes this, sorry.
+Sometimes this is caused by BetterDiscord. If you have it installed, uninstall it, let CustomRP connect to Discord at least once and then install BD back. If you don't, try running CustomRP as an administrator. If that doesn't help, try adding CustomRP (and maybe Discord) to firewall/antivirus exceptions, and then restart both applications or your whole PC. If that doesn't help, I never could figure out what causes this, sorry.
 ### The app was working before, but then it crashed and now it doesn't launch at all.
 Perhaps you have inserted a long string of fancy text (or text in a language that uses non-Latin letters) in a field and that crashed the app. To fix this, press Win+R, type `%localappdata%\maximmax42` and delete or rename folders with CustomRP in the name, then start the app. Note that this resets the app completely.
 ### The app keeps crashing when updating/trying to connect/etc.
