@@ -28,6 +28,7 @@ If you have more than one Discord client and you wish your presence to show up o
 Please note that if you have multiple Discord clients run on startup, pipe number assigned to each client might not be persistent from boot to boot and can change depending on which client started first. To prevent that, you can either start additional clients manually, or use Windows Task Scheduler to delay the startup of the clients.
 
 If you have 2 accounts that you use at the same time and want for each of them to have a different presence, then follow these steps:
+* Set up your main account first with the instructions above.
 * Grab the latest **portable (.zip)** version of CustomRP (either from [website](https://www.customrp.xyz) or [GitHub releases page](https://github.com/maximmax42/Discord-CustomRP/releases/latest)) and unpack it anywhere.
 * Open `Start Second Instance.bat` or create a shortcut to CustomRP.exe with an argument `--second-instance` (or `-2`).
 * Set up the program the same way you did your main instance.# # 
