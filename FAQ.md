@@ -20,7 +20,7 @@ This is most likely your antivirus preventing the app from launching. Add `%appd
 ### I installed CustomRP, allowed analytics and the app doesn't work anymore.
 Kill the app in the Task Manager, delete `%localappdata%\maximmax42` folder, start the app again and don't allow analytics.
 ### The app has connected, but I don't see the status in my profile.
-Make sure you have enabled activity status in Discord settings: `Activity Status` -> check `Display current activity as a status message.`
+Make sure you have enabled activity status in Discord settings: ![image](https://user-images.githubusercontent.com/2225711/188219661-49713f90-fa76-4645-b04a-fc1bc0f029bd.png)
 ### The app was working, but now it's connecting indefinitely.
 You might have gotten a timeout from Discord because of connecting/changing presence a lot. Disconnect, wait 5-10 minutes, try to connect again. Restarting Discord might help too.
 ### The app says "Wrong ID?"/"Is Discord running?" or connects indefinitely even though I'm sure I did everything right and Discord is running.
