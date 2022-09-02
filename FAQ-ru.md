@@ -30,4 +30,4 @@
 ### Приложение постоянно вылетает при проверке обновлений/попытке подключиться и т.д.
 Если приложение запускается, и вам выдаётся отчёт об ошибке с ошибкой типа `System.IO.FileNotFoundException: Не удалось загрузить файл или сборку...`, переустановите приложение.
 
-Если вы не можете найти ответ на ваш вопрос, напишите мне в Discord (maximmax42#5572) или [откройте тикет](https://github.com/maximmax42/Discord-CustomRP/issues/new/choose).
+Если вы не можете найти ответ на ваш вопрос, отправьте сообщение в канал `#support` на [сервере CustomRP в Discord](https://www.customrp.xyz/discordserver), напишите мне в ЛС (maximmax42#5572) или [откройте тикет](https://github.com/maximmax42/Discord-CustomRP/issues/new/choose).
