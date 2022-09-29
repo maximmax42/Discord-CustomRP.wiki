@@ -2,6 +2,7 @@
 # Настройка
 Если у вас возникли проблемы, проверьте [FAQ](https://github.com/maximmax42/Discord-CustomRP/wiki/FAQ-ru).
 ## Процесс настройки
+Перед тем, как начать настройку, убедитесь, что статус активности включен в настройках Discord: ![image](https://user-images.githubusercontent.com/2225711/188219714-8fa194f9-0dcc-45ca-a488-beddd5db6a8f.png)
 * Перейдите на сайт https://discord.com/developers/applications/.
 * Нажмите **New Application** в правой верхней части страницы.
 
