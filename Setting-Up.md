@@ -2,6 +2,7 @@
 # Setting Up
 If you experience any errors, check out [FAQ](https://github.com/maximmax42/Discord-CustomRP/wiki/FAQ).
 ## Setup process
+Before setting up, make sure you have enabled activity status in Discord settings: ![image](https://user-images.githubusercontent.com/2225711/188219661-49713f90-fa76-4645-b04a-fc1bc0f029bd.png)
 * Go to https://discord.com/developers/applications/.
 * Click **New Application** in the upper right corner.
 
