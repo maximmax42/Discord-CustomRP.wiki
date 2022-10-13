@@ -1,3 +1,9 @@
+***
+**WIKI HAS MOVED TO https://docs.customrp.xyz**
+
+**THIS WIKI WILL NO LONGER BE MAINTAINED!**
+***
+
 **English** | [Русский](https://github.com/maximmax42/Discord-CustomRP/wiki/Home-ru)
 # Home
 Welcome to the CustomRP wiki!
