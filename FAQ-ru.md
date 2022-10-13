@@ -1,3 +1,8 @@
+***
+**ВИКИ ПЕРЕЕХАЛА НА https://docs.customrp.xyz/v/ru**
+
+**ЭТА ВИКИ БОЛЬШЕ НЕ БУДЕТ РЕДАКТИРОВАТЬСЯ!**
+***
 [English](https://github.com/maximmax42/Discord-CustomRP/wiki/FAQ) | **Русский**
 # FAQ
 ## Вопросы
