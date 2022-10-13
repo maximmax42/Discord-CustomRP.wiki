@@ -1,3 +1,8 @@
+***
+**WIKI HAS MOVED TO https://docs.customrp.xyz**
+
+**THIS WIKI WILL NO LONGER BE MAINTAINED!**
+***
 **English** | [Русский](https://github.com/maximmax42/Discord-CustomRP/wiki/Setting-Up-ru)
 # Setting Up
 If you experience any errors, check out [FAQ](https://github.com/maximmax42/Discord-CustomRP/wiki/FAQ).
